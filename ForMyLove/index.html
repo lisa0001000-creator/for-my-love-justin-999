@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>999</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <img src="images/heartoverlay.png" class="overlay">
+
+  <div class="main-section">
+    <div class="content">
+      <h1>To The Love Of My Life</h1>
+      <p>Justin</p>
+      <button id="myButton">Click Me!</button>
+    </div>
+  </div>
+
+  <!-- FIRST POPUP -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span id="closePopup" class="close">&times;</span>
+      <h2>Click on X when done ❤️</h2>
+      <p>You're the best thing that has ever happened to me...</p>
+    </div>
+  </div>
+
+  <!-- EXTRA CONTENT WITH IMAGE -->
+  <div class="extra-content">
+    <div class="text-part">
+      <h2>And I want you to know...</h2>
+      <p>That I can't wait to finally be next to you one day...</p>
+      <p>...And go on many dates and just have fun together...</p>
+      <p>... And hold and kiss you every single day!</p>
+      <p>(Click on the mini Anakin I drew for you!)</p>
+    </div>
+
+    <img src="images/anakinchibi.png" class="side-image" id="openLovePopup">
+  </div>
+
+  <!-- SECOND POPUP (for the image) -->
+  <div id="lovePopup" class="popup">
+    <div class="popup-content">
+      <span id="closeLovePopup" class="close">&times;</span>
+      <h2>Click on X when done ❤️</h2>
+      <img src="images/flowers.png" class="popup-image">
+      <p>I drew some Cherokee roses for you.</p>
+    </div>
+  </div>
+
+  <!-- I LOVE YOU SECTION -->
+  <div class="extra-content2" id="love">
+    <p>I LOVE YOU</p>
+  </div>
+
+  <!-- ONE SCRIPT FOR EVERYTHING -->
+  <script>
+    const button = document.getElementById('myButton');
+    const popup = document.getElementById('popup');
+    const close = document.getElementById('closePopup');
+    const extraContent = document.querySelector('.extra-content');
+
+    button.addEventListener('click', () => {
+      popup.style.display = 'flex';
+      extraContent.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    close.addEventListener('click', () => {
+      popup.style.display = 'none';
+    });
+
+    window.addEventListener('click', (e) => {
+      if (e.target === popup) {
+        popup.style.display = 'none';
+      }
+    });
+
+    // IMAGE POPUP
+    const openLovePopup = document.getElementById('openLovePopup');
+    const lovePopup = document.getElementById('lovePopup');
+    const closeLovePopup = document.getElementById('closeLovePopup');
+
+  openLovePopup.addEventListener('click', () => {
+  lovePopup.style.display = 'flex';
+  document.getElementById('love').scrollIntoView({ behavior: 'smooth' });
+});
+
+
+    closeLovePopup.addEventListener('click', () => {
+      lovePopup.style.display = 'none';
+    });
+
+    window.addEventListener('click', (e) => {
+      if (e.target === lovePopup) {
+        lovePopup.style.display = 'none';
+      }
+    });
+
+    window.addEventListener('load', () => {
+  window.scrollTo(0, 0);
+});
+
+  </script>
+
+</body>
+</html>

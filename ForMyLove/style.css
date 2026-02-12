@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Gabriola', sans-serif;
+  background-color: #cf2d2d; 
+  overflow-x: hidden;          
+  position: relative;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: 0;      
+  opacity: 0.8;  
+  pointer-events: none; 
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.main-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+}
+
+h1 {
+  color: black;
+  font-size: 4em;
+  margin-bottom: 10px;
+}
+
+p {
+  color: black;
+  font-size: 3em;
+  margin-top: 0;
+}
+
+button {
+  background-color: black;
+  color: rgb(255, 255, 255);
+  padding: 15px 30px;
+  font-size: 2em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 30px;
+  font-family: 'Gabriola', sans-serif;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+  overflow-y: auto; /* allow scrolling inside popup */
+}
+
+.popup-content {
+  background-color: rgb(228, 191, 191);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 500px;
+  width: 80%;
+  position: relative;
+}
+
+.popup-image {
+  max-width: 80%;
+  max-height: 60vh;
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 2em;
+  cursor: pointer;
+}
+
+/* Extra content section */
+.extra-content {
+  padding: 200px 20px;
+  color: black;
+  position: relative;
+  text-align: center;
+}
+
+.side-image {
+  position: absolute;
+  right: 10%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 250px;
+  cursor: pointer;
+}
+
+/* I LOVE YOU section */
+.extra-content2 {
+  margin-top: 400px;
+  text-align: center;
+  color: black;
+  font-size: 3em;
+  margin-bottom: 300px;
+}
